@@ -63,7 +63,7 @@ def test_live_apply_tdm_reservation(
     if output_name is not None:
         assert output_file.name.startswith(output_name)
     else:
-        assert output_file.name == "report_pdfrest_tdm_reserved_pdf.pdf"
+        assert output_file.name == "report_pdfrest_tdm-reserved-pdf.pdf"
 
 
 @pytest.mark.asyncio
@@ -107,7 +107,7 @@ async def test_live_async_apply_tdm_reservation(
     if output_name is not None:
         assert output_file.name.startswith(output_name)
     else:
-        assert output_file.name == "report_pdfrest_tdm_reserved_pdf.pdf"
+        assert output_file.name == "report_pdfrest_tdm-reserved-pdf.pdf"
 
 
 def test_live_apply_tdm_reservation_rejects_missing_policy(
