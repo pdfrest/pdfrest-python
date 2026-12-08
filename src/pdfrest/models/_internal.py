@@ -140,7 +140,7 @@ def _validate_http_url(value: str) -> str:
     ):
         raise ValueError(message)
     try:
-        _ = _HTTP_URL_ADAPTER.validate_python(value)
+        _ = _HTTP_URL_ADAPTER.validate_python(value, strict=True)
     except ValueError:
         raise ValueError(message) from None
     return value
